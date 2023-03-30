@@ -9,3 +9,11 @@ No more fuses- It has been determined that fuses are unnecessary and that transi
 Micro Controller Integration- Adding a micro controller is desirable to have more integrated control over monitoring and commanding the power board. This device could also act as a low cost option for a replaceable serial interface driver to further protect more expensive equipment like the Jetson. A usb connection can easily be run to the rear of the board creating a robust line of communication between the Jetson and power board. Current plans are to use an Arduino seated onto header for ease of use. Future plans are to add a microcontroller directly to the board (Likely in V2 rather than a future revision of V1).
 
 Separation of regulated and thruster power- A lot of space on previous boards was taken up by the thruster connections and power lines to the battery. The traces carrying power to the thrusters were also not able to carry enough current to the thrusters without additional copper/wire soldered to the back of the board. Having a dedicated distribution board will allow for heavier copper pours on a 2-4 layer board. This will bring down the per board cost while allowing the regulated power board to have an increased layer count if necessary.
+
+## Rev B Planned Changes
+
+Integrate control for all power lines independently. Maybe isolate Arduino onto a separate 12V line to allow for power cycling of the Jetson and all other lines but maintain control over the Arduino (for timeouts and true power cycle control). This would be done using PMOS logic to allow for operation even if there is no Arduino connected.
+
+Add jumpers to the board to easily control the "key" without needing an external custom connector and other toggles like thrusters.
+
+Increase silkscreen legends for more ease of use and easier identification for users less familiar with the pinout and operation of the board
