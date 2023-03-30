@@ -1,6 +1,6 @@
 This power stack will be a major redesign from previous iterations. The main goals of this version are to separate the thruster power from the regulated board as well as integrating dedicated 12V lines for devices like the Jetson. Future revisions will also allow for the automatic shutdown of certain power lines in the event of a critical battery drop. This will all be controlled via an Arduino and allow for more to measure critical systems and display them during things like water tests as well as collecting data. Future plans have been discussed about adding a micro-controller such as an ATTINY for a smaller overall package.
 
-Major changes from previous designs:
+## Major changes from previous designs:
 
 12V lines- Previous iterations made use of 10V lines to provide power to the Jetson but power transients due to thruster draw has necessitated the use of an external 12V regulator to ensure a clean supply of power that the DVL can also work off of. The new design will use 2 separate 12V 6A lines to power the Jetson and other peripherals. Initial prototypes will likely not include this functionality but final revisions will include the ability to shut down one of the 12V lines but keep the Jetson operational in the event of a critical power situation. This is meant to prevent an over-discharge from the battery but still allowing for a proper shut down of any systems/data collection before fully powering down.
 
